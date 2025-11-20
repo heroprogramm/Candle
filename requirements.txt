@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-binance
+pandas
+plotly
+streamlit
+requests
+ta
